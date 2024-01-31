@@ -1,0 +1,4 @@
+Download: 
+1. [RF-BM-2340B1 And RF-BM-2340B1I CC2340R5 BLE5.3 or ZigBee 3.0 Wireless Module Hardware Datasheet](https://www.rfstariot.com/uploadfile/downloads/RF-BM-2340B1%20RF-BM-2340B1I%20Hardware%20Datasheet%20V1.0%2020231220.pdf)
+2. [RF-BM-2340A2 And RF-BM-2340A2I CC2340R5  BLE5.3 or ZigBee 3.0 Wireless Module Hardware Datasheet](https://www.rfstariot.com/uploadfile/downloads/RF-BM-2340A2%20RF-BM-2340A2I%20Hardware%20Datasheet%20V1.0%2020230901.pdf)
+3. [RF-BM-2340C2 CC2340R5 BLE5.3 or ZigBee 3.0 Wireless Module Hardware Datasheet](https://www.rfstariot.com/uploadfile/downloads/RF-BM-2340C2%20Hardware%20Datasheet%20V1.0%2020230901.pdf)
