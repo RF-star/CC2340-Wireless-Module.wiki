@@ -1,0 +1,5 @@
+There are four new CC2340R5 Bluetooth 5.3 modules [RF-BM-2340B1I](https://www.rfstariot.com/rf-bm-2340b1i-ble5-3-module_p112.html), [RF-BM-2340A2](https://www.rfstariot.com/compact-ble5-0-ti-cc2340r5-module-rf-bm-2340a2_p115.html), [RF-BM-2340A2I](https://www.rfstariot.com/compact-multi-protocol-cc2340r5-module-rf-bm-2340a2i-with-ipex_p116.html) and [RF-BM-2340C2](https://www.rfstariot.com/multi-protocol-cc2340r5-module-rf-bm-2340c2-with-mini-size_p117.html). Learn these TI [CC2340-based modules](https://www.rfstariot.com/cc2340_sp) from here and download hardware datasheets.
+
+For more detailed differences among them, please check the below table of CC2340 Bluetooth LE modules.
+
+![Comparison Table of RF-star CC2340 Bluetooth LE Modules](https://www.rfstariot.com/js/htmledit/kindeditor/attached/20240131/20240131093218_76094.png)
